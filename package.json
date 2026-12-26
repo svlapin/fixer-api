@@ -47,7 +47,7 @@
     "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "terser": "5.51.4",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "typescript": "5.9.3",
     "typescript-eslint": "8.77.0"
   },
